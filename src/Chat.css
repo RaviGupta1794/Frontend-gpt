@@ -439,3 +439,18 @@
     font-size: 12px;
   }
 }
+
+/* //blinking cursor */
+
+.blinking-cursor {
+  display: inline-block;
+  margin-left: 4px;
+  font-weight: bold;
+  animation: blink 0.8s steps(2, start) infinite;
+}
+
+@keyframes blink {
+  to {
+    visibility: hidden;
+  }
+}
